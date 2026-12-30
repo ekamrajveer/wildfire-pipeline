@@ -1,0 +1,4 @@
+{"type": "FeatureCollection", "features": [
+ {"type": "Feature", "id": "a.1", "properties": {"hectares": 12.5, "stage_of_control": "OC"}, "geometry": {"type": "Point", "coordinates": [-113.5, 53.5]}},
+ {"type": "Feature", "id": "a.2", "properties": {"hectares": 0.1, "stage_of_control": "UC"}, "geometry": {"type": "Point", "coordinates": [-120.0, 55.0]}}
+]}
